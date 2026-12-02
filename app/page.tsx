@@ -577,7 +577,7 @@ export default function HomePage() {
                     Vehicle Selection &amp; Capacity
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Choose Scooters (20 kg), Auto Rickshaws (100 kg), 3-Wheeler Cargo (500 kg), Cargo EVs (450 kg), and Mini Trucks with upfront fares and free loading time.
+                    Choose 3-Wheeler Cargo (650 kg), Cargo Vans (600 kg), Mini Trucks, Pickups, and 14ft Heavy Vehicles (up to 4 Ton) with instant route estimates.
                   </p>
                 </div>
                 <div className="relative pt-6 pb-6 px-4 bg-gradient-to-b from-slate-900 via-slate-900 to-slate-950 border-t border-slate-100 overflow-hidden flex items-center justify-center mt-auto">
@@ -586,20 +586,22 @@ export default function HomePage() {
                   {/* Smartphone Chassis */}
                   <div className="relative w-full max-w-[270px] rounded-[2.2rem] p-2 bg-gradient-to-b from-slate-700 via-slate-800 to-slate-900 shadow-[0_20px_40px_rgba(0,0,0,0.5)] border border-slate-600/50 group-hover:scale-[1.02] transition-transform duration-300">
                     {/* Dynamic Island Notch */}
-                    <div className="absolute top-3.5 left-1/2 -translate-x-1/2 w-20 h-4 bg-slate-950 rounded-full z-20 flex items-center justify-end pr-2 shadow-sm">
+                    <div className="absolute top-3 left-1/2 -translate-x-1/2 w-20 h-3.5 bg-slate-950 rounded-full z-20 flex items-center justify-end pr-2 shadow-sm">
                       <div className="w-1.5 h-1.5 rounded-full bg-slate-800/80" />
                     </div>
 
                     {/* Screen Inset */}
-                    <div className="relative aspect-[9/15.5] w-full rounded-[1.7rem] overflow-hidden bg-slate-950 border border-slate-700/60 shadow-inner">
-                      <Image
-                        src="/images/mobile-vehicles-clean.jpg"
-                        alt="GO-PARTNER Customer App Fleet and Vehicle Selection Screen"
-                        fill
-                        sizes="(max-width: 768px) 100vw, 33vw"
-                        className="object-cover object-top"
-                        loading="lazy"
-                      />
+                    <div className="relative aspect-[9/19.2] w-full rounded-[1.7rem] overflow-hidden bg-white border border-slate-700/60 shadow-inner flex flex-col pt-5">
+                      <div className="relative flex-1 w-full">
+                        <Image
+                          src="/images/mobile-vehicles-clean.jpg"
+                          alt="GO-PARTNER Customer App Fleet and Vehicle Selection Screen"
+                          fill
+                          sizes="(max-width: 768px) 100vw, 33vw"
+                          className="object-cover object-top"
+                          loading="lazy"
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -624,20 +626,22 @@ export default function HomePage() {
                   {/* Smartphone Chassis */}
                   <div className="relative w-full max-w-[270px] rounded-[2.2rem] p-2 bg-gradient-to-b from-slate-700 via-slate-800 to-slate-900 shadow-[0_20px_40px_rgba(0,0,0,0.5)] border border-slate-600/50 group-hover:scale-[1.02] transition-transform duration-300">
                     {/* Dynamic Island Notch */}
-                    <div className="absolute top-3.5 left-1/2 -translate-x-1/2 w-20 h-4 bg-slate-950 rounded-full z-20 flex items-center justify-end pr-2 shadow-sm">
+                    <div className="absolute top-3 left-1/2 -translate-x-1/2 w-20 h-3.5 bg-slate-950 rounded-full z-20 flex items-center justify-end pr-2 shadow-sm">
                       <div className="w-1.5 h-1.5 rounded-full bg-slate-800/80" />
                     </div>
 
                     {/* Screen Inset */}
-                    <div className="relative aspect-[9/15.5] w-full rounded-[1.7rem] overflow-hidden bg-slate-950 border border-slate-700/60 shadow-inner">
-                      <Image
-                        src="/images/mobile-driver-clean.jpg"
-                        alt="GO-PARTNER Driver App Online Duty and Dispatch Screen"
-                        fill
-                        sizes="(max-width: 768px) 100vw, 33vw"
-                        className="object-cover object-top"
-                        loading="lazy"
-                      />
+                    <div className="relative aspect-[9/19.2] w-full rounded-[1.7rem] overflow-hidden bg-white border border-slate-700/60 shadow-inner flex flex-col pt-5">
+                      <div className="relative flex-1 w-full">
+                        <Image
+                          src="/images/mobile-driver-clean.jpg"
+                          alt="GO-PARTNER Driver App Online Duty and Dispatch Screen"
+                          fill
+                          sizes="(max-width: 768px) 100vw, 33vw"
+                          className="object-cover object-top"
+                          loading="lazy"
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -653,7 +657,7 @@ export default function HomePage() {
                     Toll Included &amp; Fare Boost
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    All highway tolls are pre-included with zero extra cash on the road. Add optional voluntary priority boosts (+₹20 to +₹200) for instant driver pickup via UPI or Cash.
+                    All highway tolls are pre-included with zero extra cash on the road. Offer your custom fare (-₹200 to +₹200) for instant driver pickup via UPI or Cash.
                   </p>
                 </div>
                 <div className="relative pt-6 pb-6 px-4 bg-gradient-to-b from-slate-900 via-slate-900 to-slate-950 border-t border-slate-100 overflow-hidden flex items-center justify-center mt-auto">
@@ -662,20 +666,22 @@ export default function HomePage() {
                   {/* Smartphone Chassis */}
                   <div className="relative w-full max-w-[270px] rounded-[2.2rem] p-2 bg-gradient-to-b from-slate-700 via-slate-800 to-slate-900 shadow-[0_20px_40px_rgba(0,0,0,0.5)] border border-slate-600/50 group-hover:scale-[1.02] transition-transform duration-300">
                     {/* Dynamic Island Notch */}
-                    <div className="absolute top-3.5 left-1/2 -translate-x-1/2 w-20 h-4 bg-slate-950 rounded-full z-20 flex items-center justify-end pr-2 shadow-sm">
+                    <div className="absolute top-3 left-1/2 -translate-x-1/2 w-20 h-3.5 bg-slate-950 rounded-full z-20 flex items-center justify-end pr-2 shadow-sm">
                       <div className="w-1.5 h-1.5 rounded-full bg-slate-800/80" />
                     </div>
 
                     {/* Screen Inset */}
-                    <div className="relative aspect-[9/15.5] w-full rounded-[1.7rem] overflow-hidden bg-slate-950 border border-slate-700/60 shadow-inner">
-                      <Image
-                        src="/images/mobile-bidding-clean.jpg"
-                        alt="GO-PARTNER Customer App Toll Free and Voluntary Bidding Screen"
-                        fill
-                        sizes="(max-width: 768px) 100vw, 33vw"
-                        className="object-cover object-top"
-                        loading="lazy"
-                      />
+                    <div className="relative aspect-[9/19.2] w-full rounded-[1.7rem] overflow-hidden bg-white border border-slate-700/60 shadow-inner flex flex-col pt-5">
+                      <div className="relative flex-1 w-full">
+                        <Image
+                          src="/images/mobile-bidding-clean.jpg"
+                          alt="GO-PARTNER Customer App Toll Free and Voluntary Bidding Screen"
+                          fill
+                          sizes="(max-width: 768px) 100vw, 33vw"
+                          className="object-cover object-top"
+                          loading="lazy"
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
