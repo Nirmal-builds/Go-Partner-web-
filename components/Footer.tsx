@@ -6,7 +6,6 @@ import { Phone, Mail, MapPin, MessageSquare, ArrowUpRight } from 'lucide-react';
 import Logo from './Logo';
 import {
   GOOGLE_PLAY_URL,
-  ASH_SOLUTION_URL,
   CONTACT_PHONE,
   CONTACT_PHONE_RAW,
   CONTACT_EMAIL,
@@ -18,7 +17,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-brand-navy text-white pt-16 pb-0 border-t border-slate-800 overflow-hidden">
+    <footer className="bg-brand-navy text-white pt-16 pb-10 border-t border-slate-800 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-12 border-b border-slate-800/80">
           {/* Col 1: Company Information & Logo (lg: 4 cols) */}
@@ -296,43 +295,6 @@ export default function Footer() {
             >
               Cookie Settings
             </button>
-          </div>
-        </div>
-      </div>
-
-      {/* Dedicated Developer Banner: Powered by ASH Solutions */}
-      <div className="relative w-full bg-gradient-to-r from-[#070F1E] via-[#0D1E3A] to-[#070F1E] border-t border-slate-800/80 py-6 sm:py-7 px-4 sm:px-6 lg:px-8 overflow-hidden">
-        {/* Subtle decorative ambient lights & top accent line */}
-        <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-brand-orange/40 to-transparent pointer-events-none" />
-        <div className="absolute -top-12 left-1/4 w-72 h-32 bg-brand-orange/5 rounded-full blur-2xl pointer-events-none" />
-        <div className="absolute -bottom-12 right-1/4 w-72 h-32 bg-brand-blue/10 rounded-full blur-2xl pointer-events-none" />
-
-        <div className="relative max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-5">
-          <div className="text-center md:text-left">
-            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-brand-orange/10 border border-brand-orange/30 text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-brand-orange mb-1.5">
-              <span className="w-1.5 h-1.5 rounded-full bg-brand-orange animate-pulse" />
-              <span>Website Design &amp; Development</span>
-            </div>
-            <h3 className="text-lg sm:text-xl font-bold font-heading text-white tracking-tight flex items-center justify-center md:justify-start gap-1.5 flex-wrap">
-              <span className="text-slate-200">Powered by</span>
-              <span className="text-white hover:text-brand-orange transition-colors">ASH Solutions</span>
-            </h3>
-            <p className="text-xs sm:text-[13px] text-slate-300 mt-1 max-w-xl leading-relaxed">
-              Engineered with modern web performance, bespoke design, and seamless logistics technology.
-            </p>
-          </div>
-
-          <div className="flex items-center gap-3 w-full sm:w-auto justify-center md:justify-end flex-shrink-0">
-            <a
-              href={ASH_SOLUTION_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-2.5 sm:py-3 bg-gradient-to-r from-[#FF5500] via-brand-orange to-[#FF7A1A] hover:from-[#E64D00] hover:to-brand-orange text-white text-xs font-bold uppercase tracking-wider rounded-lg shadow-md shadow-brand-orange/25 hover:shadow-lg hover:shadow-brand-orange/40 border border-white/20 transition-all duration-300 hover:scale-[1.03] active:scale-[0.98] whitespace-nowrap"
-              title="Visit Official ASH Solutions Website"
-            >
-              <span>Visit ASH Solutions</span>
-              <ArrowUpRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-            </a>
           </div>
         </div>
       </div>
