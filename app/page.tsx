@@ -594,7 +594,7 @@ export default function HomePage() {
                     <div className="relative aspect-[9/19.2] w-full rounded-[1.7rem] overflow-hidden bg-white border border-slate-700/60 shadow-inner flex flex-col pt-5">
                       <div className="relative flex-1 w-full">
                         <Image
-                          src="/images/mobile-vehicles-clean.jpg"
+                          src="/images/mobile-vehicles-v2.jpg"
                           alt="GO-PARTNER Customer App Fleet and Vehicle Selection Screen"
                           fill
                           sizes="(max-width: 768px) 100vw, 33vw"
@@ -634,7 +634,7 @@ export default function HomePage() {
                     <div className="relative aspect-[9/19.2] w-full rounded-[1.7rem] overflow-hidden bg-white border border-slate-700/60 shadow-inner flex flex-col pt-5">
                       <div className="relative flex-1 w-full">
                         <Image
-                          src="/images/mobile-driver-clean.jpg"
+                          src="/images/mobile-driver-v2.jpg"
                           alt="GO-PARTNER Driver App Online Duty and Dispatch Screen"
                           fill
                           sizes="(max-width: 768px) 100vw, 33vw"
@@ -674,7 +674,7 @@ export default function HomePage() {
                     <div className="relative aspect-[9/19.2] w-full rounded-[1.7rem] overflow-hidden bg-white border border-slate-700/60 shadow-inner flex flex-col pt-5">
                       <div className="relative flex-1 w-full">
                         <Image
-                          src="/images/mobile-bidding-clean.jpg"
+                          src="/images/mobile-bidding-v2.jpg"
                           alt="GO-PARTNER Customer App Toll Free and Voluntary Bidding Screen"
                           fill
                           sizes="(max-width: 768px) 100vw, 33vw"
